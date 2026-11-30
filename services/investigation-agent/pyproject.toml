@@ -3,30 +3,30 @@ name = "tarka-investigation-agent"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-  "PyYAML==6.0.3",
+  "PyYAML==6.0.4",
   "structlog>=26.1.0",
-  "fastapi>=0.141.1",
-  "fpdf2>=2.8.8",
-  "python-multipart>=0.0.32",
-  "uvicorn[standard]>=0.53.0",
-  "httpx>=0.28.1",
+  "fastapi>=0.165.0",
+  "fpdf2>=2.9.0",
+  "python-multipart>=0.0.34",
+  "uvicorn[standard]>=0.54.0",
+  "httpx>=0.29.0",
   "openpyxl>=3.1.5",
-  "pydantic>=2.13.5",
-  "pydantic-settings>=2.15.0",
-  "psycopg[binary]>=3.3.6",
+  "pydantic>=2.14.4",
+  "pydantic-settings>=2.16.3",
+  "psycopg[binary]>=3.3.9",
   "tarka-collaboration-chat-bridge @ file:../collaboration-chat-bridge",
 ]
 
 [project.optional-dependencies]
 dev = [
-  "pytest>=9.1.1",
-  "pytest-asyncio>=1.4.0",
+  "pytest>=9.2.0",
+  "pytest-asyncio>=1.5.0",
   "pytest-cov>=7.1.0",
-  "respx>=0.22.0",
+  "respx>=0.23.1",
 ]
 
 [build-system]
-requires = ["setuptools>=84.0.0"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
