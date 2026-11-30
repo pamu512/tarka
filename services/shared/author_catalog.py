@@ -33,6 +33,9 @@ PAYLOAD_FIELDS = (
     "first_order_promo",
     "new_account",
     "coupon_stack",
+    "wardrobing",
+    "false_inr",
+    "empty_box",
 )
 IDENTITY_FIELDS = (
     "event_type",
