@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "name": "seed_holiday_return_inr_wardrobing_observe",
+  "mode": "shadow",
+  "authored_by": "seed",
+  "is_ai_authored": false,
+  "observe_locked": true,
+  "author_notes": "Observe only. Cannot leave Observe or auto-Promote. First-party wardrobing / false-INR / empty-box flags on existing refund + delivery. Fail-closed when the fields are absent. Not production loss-prevention evidence.",
+  "rules": [
+    {
+      "id": "seed_refund_wardrobing",
+      "when": [
+        { "field": "event_type", "op": "eq", "value": "refund" },
+        { "field": "wardrobing", "op": "eq", "value": true }
+      ],
+      "tags": [],
+      "score_delta": 8,
+      "description": "Refund flagged as wardrobing — the item was used or worn, then sent back."
+    },
+    {
+      "id": "seed_delivery_or_refund_false_inr",
+      "when": [
+        { "field": "event_type", "op": "in", "value": ["delivery", "refund"] },
+        { "field": "false_inr", "op": "eq", "value": true }
+      ],
+      "tags": [],
+      "score_delta": 8,
+      "description": "Delivery or refund flagged as a false item-not-received claim."
+    },
+    {
+      "id": "seed_delivery_or_refund_empty_box",
+      "when": [
+        { "field": "event_type", "op": "in", "value": ["delivery", "refund"] },
+        { "field": "empty_box", "op": "eq", "value": true }
+      ],
+      "tags": [],
+      "score_delta": 8,
+      "description": "Delivery or refund flagged as an empty-box or item-swap return."
+    }
+  ],
+  "tag_rules": []
+}

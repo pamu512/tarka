@@ -80,6 +80,11 @@
     "source": "tarka_core"
   },
   {
+    "name": "empty_box",
+    "explanation": "First-party flag: this delivery or refund is an empty-box or item-swap return. Missing means absent — fail-closed.",
+    "source": "tarka_core"
+  },
+  {
     "name": "entity_id",
     "explanation": "Primary entity identifier",
     "source": "tarka_core"
@@ -107,6 +112,11 @@
   {
     "name": "event_type",
     "explanation": "Event type identity field",
+    "source": "tarka_core"
+  },
+  {
+    "name": "false_inr",
+    "explanation": "First-party flag: this delivery or refund is a false item-not-received claim. Missing means absent — fail-closed.",
     "source": "tarka_core"
   },
   {
@@ -247,6 +257,11 @@
   {
     "name": "vendor_incognia_risk",
     "explanation": "Vendor incognia risk score",
+    "source": "tarka_core"
+  },
+  {
+    "name": "wardrobing",
+    "explanation": "First-party flag: this refund is wardrobing — the item was used or worn, then returned. Missing means absent — fail-closed.",
     "source": "tarka_core"
   },
   {

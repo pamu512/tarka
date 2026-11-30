@@ -120,6 +120,9 @@ def test_catalog_payload_is_frozen_extras():
         "first_order_promo",
         "new_account",
         "coupon_stack",
+        "wardrobing",
+        "false_inr",
+        "empty_box",
     ]
 
 
