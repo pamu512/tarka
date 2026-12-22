@@ -57,7 +57,7 @@ jobs:
           source "${GITHUB_WORKSPACE}/.venv/bin/activate"
           pip install --upgrade pip
           pip install ./crates/tarka-py
-          pip install "pytest>=8" "grpcio-tools==1.80.0" "mypy-protobuf==3.6.0"
+          pip install "pytest>=8" "grpcio-tools==1.80.1" "mypy-protobuf==3.6.0"
 
       - name: Verify Proto Codegen
         run: |
